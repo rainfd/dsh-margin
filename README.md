@@ -155,3 +155,7 @@ node probes/margin_readonly_probe.mjs   # 对真实实例只读验证
    （如实测 88 条未读中 rss 38 / wechat 23 / manual_url 15 / github_research 8 / video 4）。
 2. **每日上限**：避免一次性灌爆任务账本。
 3. **去重水位线**：以 `sourceUrl` / `marginCandidateId` 判重，避免重复建任务。
+
+飞书 /dsh-margin 已验证
+
+飞书链路已验证
