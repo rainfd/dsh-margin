@@ -157,3 +157,5 @@ node probes/margin_readonly_probe.mjs   # 对真实实例只读验证
 3. **去重水位线**：以 `sourceUrl` / `marginCandidateId` 判重，避免重复建任务。
 
 飞书 /dsh-margin 已验证
+
+飞书链路已验证
